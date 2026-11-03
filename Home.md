@@ -1,3 +1,6 @@
 Welcome to the iluminint wiki!
 
-This is a mod of Minetest game.
+Command fixme use: /fixme [integer 2 to 8],
+example: /fixme 2
+
+.
